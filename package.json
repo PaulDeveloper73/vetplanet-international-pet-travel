@@ -1,0 +1,1 @@
+{"name":"vetplanet","private":true,"scripts":{"build":"python3 build.py && tailwindcss -i assets/css/input.css -o assets/css/output.css --minify"},"devDependencies":{"tailwindcss":"3.4.17","lucide":"0.469.0"}}
